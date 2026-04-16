@@ -21,6 +21,16 @@ Google lets you export your YouTube watch history through [Takeout](https://take
 
 It enriches each video with real metadata (title, duration, channel, category, view count, published date) from the YouTube Data API, and optionally pulls transcripts too.
 
+<img width="1222" height="553" alt="image" src="https://github.com/user-attachments/assets/69c30f98-7de7-408b-a4cc-eb41a025e8f0" />
+
+<img width="1221" height="424" alt="image" src="https://github.com/user-attachments/assets/ced2363c-00c1-4919-a39f-52d73d42f892" />
+
+<img width="1239" height="419" alt="image" src="https://github.com/user-attachments/assets/eee60543-0e30-47c0-8d72-a2d7c8a4d0cb" />
+
+<img width="1242" height="332" alt="image" src="https://github.com/user-attachments/assets/6c24d77e-5bd6-446b-a390-9eaf740cf394" />
+
+<img width="1217" height="375" alt="image" src="https://github.com/user-attachments/assets/abdddd48-ade1-4744-9ef5-bb815d82d2ca" />
+
 ## Why not just run one script?
 
 Because the hard part isn't analysis — it's data quality. The pipeline is split into four steps so each one can be rerun independently when the one before it changes:
