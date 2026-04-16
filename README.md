@@ -56,8 +56,8 @@ Step 2 is expensive (API quota, sometimes IP rate limits) and the output is reus
 ### Install
 
 ```bash
-git clone https://github.com/YOURNAME/yt-watch-history-analyzer.git
-cd yt-watch-history-analyzer
+git clone [https://github.com/YOURNAME/yt-watch-history-analyzer.git](https://github.com/jayaramcs/youtube-watch-summary)
+cd youtube-watch-summary
 pip install -r requirements.txt
 ```
 
