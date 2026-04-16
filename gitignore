@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# User data — NEVER commit these. They contain personal watch history.
+watch-history.html
+watch-history.json
+video_reference.json
+metadata_cache.json
+transcript_cache.json
+*.json.tmp
+report*.html
+
+# API keys and secrets
+.env
+*.key
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
